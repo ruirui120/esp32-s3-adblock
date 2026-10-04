@@ -17,3 +17,23 @@ src/secrets.h
 
 # Backups / scratch
 *.bak
+
+# Local deployment credentials and logs
+LOCAL_ACCESS.md
+logs/
+
+# Packaged local firmware (contains local management credentials)
+firmware/
+
+# Local deployment records and machine-specific helper
+deployment.json
+S3_adaptation.patch
+project.ps1
+使用说明.md
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Upstream C3-only web-installer assets are retained locally, not published by the S3 port.
+/docs/

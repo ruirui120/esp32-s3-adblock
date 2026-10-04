@@ -1,3 +1,16 @@
+# ESP32-S3 AdBlock (N16R8 port)
+
+This repository adds a tested ESP32-S3 build to
+[M-Abozaid/esp32-c3-adblock](https://github.com/M-Abozaid/esp32-c3-adblock), based on
+upstream commit `19473839c27d10f666406a3ae62df97b7b155273`.
+The default PlatformIO environment is now `s3`; the original `c3` and `esp32dev`
+environments remain available.
+
+**Start here: [ESP32-S3 setup and validation](README_S3.md).**
+
+The upstream project description follows. Its C3-specific partition and hardware
+details apply to the original build, rather than the new 16MB S3 configuration.
+
 # esp32-c3-adblock
 
 [日本語 README](README_JP.md)

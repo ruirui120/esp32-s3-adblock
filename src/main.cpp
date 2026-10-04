@@ -548,6 +548,8 @@ static void startConfigPortal() {
 void setup() {
   Serial.begin(115200); delay(300);
   Serial.println("\n[c3-adblock] booting");
+  Serial.printf("hardware: %s, flash %u bytes, PSRAM %u bytes\n",
+                ESP.getChipModel(), ESP.getFlashChipSize(), ESP.getPsramSize());
   if (!LittleFS.begin(true)) Serial.println("LittleFS FAILED");
   blocklist = LittleFS.open(BLOCKLIST_PATH, "r");
   if (blocklist) {
